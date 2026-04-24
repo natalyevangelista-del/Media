@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cálculo de Média</title>
+</head>
+<body>
+
+<h2>Calcular Média do Aluno</h2>
+
+<label>Nota 1:</label>
+<input type="number" id="nota1"><br><br>
+
+<label>Nota 2:</label>
+<input type="number" id="nota2"><br><br>
+
+<label>Nota 3:</label>
+<input type="number" id="nota3"><br><br>
+
+<button onclick="calcularMedia()">Calcular</button>
+
+<h3 id="resultado"></h3>
+
+<script>
+function calcularMedia() {
+    let n1 = parseFloat(document.getElementById("nota1").value);
+    let n2 = parseFloat(document.getElementById("nota2").value);
+    let n3 = parseFloat(document.getElementById("nota3").value);
+
+    let media = (n1 + n2 + n3) / 3;
+
+    let status = media >= 7 ? "Aprovado" : "Reprovado";
+
+    document.getElementById("resultado").innerHTML =
+        "Média: " + media.toFixed(2) + " - " + status;
+}
+</script>
+
+</body>
+</html>
